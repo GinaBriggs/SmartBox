@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@huggingface/inference": "^4.13.0",
+    "axios": "^1.12.2",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "firebase-admin": "^13.5.0",
+    "openai": "^6.6.0",
+    "passport-azure-ad": "^4.3.5"
+  }
+}
